@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  color: #1F3864;
+  background-color: #D6E4F0;
+}
+
+.carte {
+  width: 480px;
+  max-width: 96%;
+  padding: 24px;
+  text-align: center;
+  background-color: white;
+  border-radius: 16px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.infos {
+  display: flex;
+  justify-content: space-around;
+  font-size: 18px;
+  background-color: #F3F7FB;
+  border-radius: 8px;
+}
+
+.infos span {
+  font-weight: bold;
+}
+
+.message {
+  min-height: 24px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.btn-principal {
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: #1F3864;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-principal:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(15, 26px);
+  grid-template-rows: repeat(15, 26px);
+  justify-content: center;
+  margin-top: 16px;
+}
+
+/* Classe à donner aux cases créées avec JavaScript */
+.case {
+  background-color: #F3F7FB;
+  border: 1px solid #D6E4F0;
+}
+
+/* Classes à ajouter et à retirer avec JavaScript */
+.serpent {
+  background-color: #2E75B6;
+}
+
+.tete {
+  background-color: #1F3864;
+}
+
+.pomme {
+  background-color: #B71C1C;
+  border-radius: 50%;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="carte">
+    <h1>Simon</h1>
+
+    <div class="infos">
+      <p>Niveau : <span id="niveau">0</span></p>
+    </div>
+
+    <div class="plateau">
+      <button class="couleur" id="vert" data-couleur="vert">Vert</button>
+      <button class="couleur" id="rouge" data-couleur="rouge">Rouge</button>
+      <button class="couleur" id="jaune" data-couleur="jaune">Jaune</button>
+      <button class="couleur" id="bleu" data-couleur="bleu">Bleu</button>
+    </div>
+
+    <p class="message" id="message">Cliquez sur Commencer.</p>
+    <button class="btn-principal" id="btn-commencer">Commencer</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

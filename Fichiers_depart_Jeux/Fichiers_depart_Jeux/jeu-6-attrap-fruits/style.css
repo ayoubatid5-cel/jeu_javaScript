@@ -1,0 +1,41 @@
+
+/* Étape 1 : réaliser la page en HTML et CSS */
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+#jeu {
+    width: 400px;
+    height: 400px;
+    background-color: lightgreen;
+    margin: auto;
+    position: relative;
+    overflow: hidden;
+}
+
+#fruit {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    font-size: 30px;
+}
+
+#panier {
+    width: 80px;
+    height: 30px;
+    position: absolute;
+    top: 360px;
+    left: 160px;
+    font-size: 25px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
